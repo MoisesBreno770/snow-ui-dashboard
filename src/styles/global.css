@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+
+body {
+    background: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    transition: all 200ms ease-in-out;
+    color: #1C1C1C;
+}
+
+[data-theme="dark"] body {
+  @apply text-white bg-[#1C1C1C];
+} 
